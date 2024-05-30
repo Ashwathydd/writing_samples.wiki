@@ -56,4 +56,4 @@
 
 By following these steps, you can set up and launch your own YouTube channel and start building a loyal audience.
 
-Like|Share|Subscribe**## **
+**Like|Share|Subscribe**
